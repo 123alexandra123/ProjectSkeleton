@@ -1,3 +1,4 @@
+// context nativ sdl2: incarca biblioteca sdl2 in functie de platforma si arhitectura
 using System.Diagnostics.CodeAnalysis;
 using System.Reflection;
 using System.Runtime.InteropServices;

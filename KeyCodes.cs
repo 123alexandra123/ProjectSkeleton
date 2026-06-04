@@ -1,3 +1,4 @@
+// enumeratie coduri de scanare pentru tastatura, mapate la valorile sdl2
 namespace TheAdventure;
 
 public enum KeyCode : UInt16
